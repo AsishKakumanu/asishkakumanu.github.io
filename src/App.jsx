@@ -1,4 +1,4 @@
-import React, { useEffect, useLayoutEffect } from 'react'
+import { useEffect, useLayoutEffect } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import { useAtom } from 'jotai'
 import { AnimatePresence, MotionConfig } from 'framer-motion'
@@ -38,7 +38,7 @@ function App() {
         document.documentElement.classList.remove('no-transitions')
       })
     })
-  }, [])
+  }, [setDarkMode])
 
   // Update theme when darkMode state changes
   useEffect(() => {

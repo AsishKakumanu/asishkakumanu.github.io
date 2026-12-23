@@ -1,4 +1,3 @@
-import React from 'react'
 import { motion } from 'framer-motion'
 import SEO from '@components/SEO'
 import Anchor from '@components/Anchor'
@@ -58,7 +57,7 @@ function Contact() {
                 <span className="underline">Links</span>
               </motion.h3>
               <motion.p className="contactPara fontWeight350" variants={itemVariants}>
-                Here are all the ways you can connect to me or follow my work. I'm mostly active
+                Here are all the ways you can connect to me or follow my work. I&apos;m mostly active
                 in Linkedin{' '}
                 <span className="darkmode-ignore" role="img" aria-label=":suitcase:">
                   💼
@@ -125,7 +124,7 @@ function Contact() {
               animate="animate"
             >
               <h3 className="header">
-                <span className="underline">Let's Discuss!</span>{' '}
+                <span className="underline">Let&apos;s Discuss!</span>{' '}
                 <span className="darkmode-ignore" role="img" aria-label=":nerd:">
                   🤓
                 </span>
