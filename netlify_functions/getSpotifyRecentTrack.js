@@ -1,4 +1,4 @@
-const fetch = require("node-fetch");
+import fetch from "node-fetch";
 
 const TOKEN_ENDPOINT = "https://accounts.spotify.com/api/token";
 const RECENTLY_PLAYED_ENDPOINT = "https://api.spotify.com/v1/me/player/recently-played?limit=16";
@@ -25,7 +25,7 @@ async function getAccessToken() {
   return response.json();
 }
 
-exports.handler = async function () {
+export async function handler() {
   try {
     const { access_token } = await getAccessToken();
 
@@ -56,4 +56,4 @@ exports.handler = async function () {
       body: JSON.stringify({ error: "Failed to fetch Spotify data" }),
     };
   }
-};
+}

@@ -2,11 +2,11 @@
   directory = "netlify_functions"
 
 [build]
-  command = "rm -rf node_modules && npm ci --legacy-peer-deps && npm run build"
+  command = "npm ci --legacy-peer-deps && npm run lint && npm audit --audit-level=critical && npm run build"
   publish = "dist"
 
 [build.environment]
-  NODE_VERSION = "18"
+  NODE_VERSION = "20"
   NPM_FLAGS = "--legacy-peer-deps"
 
 [[redirects]]

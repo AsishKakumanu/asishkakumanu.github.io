@@ -28,6 +28,6 @@ export default [
   },
   {
     files: ['netlify_functions/**/*.js'],
-    languageOptions: { globals: globals.node, sourceType: 'commonjs' },
+    languageOptions: { globals: globals.node },
   },
 ]
