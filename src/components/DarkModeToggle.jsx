@@ -1,4 +1,3 @@
-import React from 'react'
 import { useAtom } from 'jotai'
 import { darkModeAtom } from '@/store/atoms'
 import './DarkModeToggle.css'

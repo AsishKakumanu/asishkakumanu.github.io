@@ -25,7 +25,7 @@ async function getAccessToken() {
   return response.json();
 }
 
-exports.handler = async function (event, context) {
+exports.handler = async function () {
   try {
     const { access_token } = await getAccessToken();
 
@@ -46,7 +46,7 @@ exports.handler = async function (event, context) {
       },
       body: JSON.stringify({ result: data }),
     };
-  } catch (error) {
+  } catch {
     return {
       statusCode: 500,
       headers: {
